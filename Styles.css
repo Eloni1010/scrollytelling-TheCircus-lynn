@@ -1,0 +1,50 @@
+:root{
+  --pierrotColor: #C90D27;
+  --pierrotText:#FFCC00;
+  --columbinaColor: #FF84D6;
+  --harlequinColor: #00B400;
+  --jesterColor: #9402B3;
+  --ticketTakerColor:#ffffff;
+  --doctorColor:#00B1A8;
+  --mcColor:#787878;
+  --lightGrey:#787878;
+  --darkGrey:#000000;
+}
+body {
+  background: var(--lightGrey);
+}
+.curtain {
+  fill: #9390f2;
+  stroke: #6f6cbd;
+  stroke-width: 10px;
+}
+.textBox {
+  fill: #000000;
+  stroke-width: 5px;
+}
+.pierrot {
+ stroke: var(--pierrotText);
+}
+
+.ticketTaker {
+ stroke: var(--ticketTakerColor);
+}
+.jester {
+ stroke: var(--jesterColor);
+}
+.harlequin {
+ stroke: var(--harlequinColor);
+}
+.doctor {
+ stroke: var(--doctorColor);
+}
+.columbina {
+  stroke: var(--columbinaColor);
+}
+.ticket {
+  stroke-width:20px;
+  fill:#000000;
+}
+.pierrotTicket {
+  stroke: var(--pierrotColor)
+}
